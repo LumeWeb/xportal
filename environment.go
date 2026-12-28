@@ -127,9 +127,12 @@ func (b Builder) newEnvironment(ctx context.Context) (*environment, error) {
 		return nil, err
 	}
 
+	inherited := dropOverridden(env.inheritPortalReplacements(ctx), b.Replacements)
+	env.replacements = append(inherited, b.Replacements...)
+
 	// specify module replacements before pinning versions
 	replaced := make(map[string]string)
-	for _, r := range b.Replacements {
+	for _, r := range env.replacements {
 		log.Printf("[INFO] Replace %s => %s", r.Old.String(), r.New.String())
 		replaced[r.Old.String()] = r.New.String()
 	}

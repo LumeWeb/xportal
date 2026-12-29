@@ -1,12 +1,13 @@
 module go.lumeweb.com/xportal // v0.2.20
 
-go 1.22
+go 1.22.0
 
 require (
 	github.com/Masterminds/semver/v3 v3.4.0
 	github.com/google/shlex v0.0.0-20191202100458-e7afc7fbc510
 	github.com/josephspurrier/goversioninfo v1.4.1
 	github.com/spf13/cobra v1.10.2
+	golang.org/x/mod v0.21.0
 )
 
 require (

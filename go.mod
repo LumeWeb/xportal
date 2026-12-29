@@ -1,4 +1,4 @@
-module go.lumeweb.com/xportal // v0.2.20
+module go.lumeweb.com/xportal // v0.2.21
 
 go 1.22.0
 

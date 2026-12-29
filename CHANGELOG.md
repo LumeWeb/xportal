@@ -1,5 +1,11 @@
 # @lumeweb/xportal
 
+## 0.2.21 (2026-12-29)
+
+### Fixes
+
+- honor Portal's own replace directives
+
 ## 0.2.20 (2026-08-31)
 
 ### Features
